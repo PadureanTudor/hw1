@@ -41,7 +41,7 @@ p {
 }
 
 #navdiv {
-    background: rgb(255, 179, 36);
+    background: #FFA500;
     min-height: 4em;
     display: flex;
     justify-content: space-between;
@@ -49,7 +49,7 @@ p {
     align-items: center;
     padding-left: 2em;
     padding-right: 2em;
-    border-bottom: 1px solid rgb(236, 166, 36);
+    border-bottom: 1px solid #ED9A00;
 }
 
 #navhome {
@@ -87,20 +87,20 @@ p {
     border-bottom: 1px solid #ECEDEE;
 }
 
-.maindiv > section.card {
-    padding: 0.5em;
-    display: flex;
-    justify-content: space-between;
-    flex-direction: column;
-}
 
 section {
     margin-top: 5em;
 }
 
+section.card {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
 section.card > * > img {
+    box-shadow: 0px 0px 20px 5px rgb(0, 0, 0, 20%);
     min-width: 50%;
-    border-radius: 2em;
 }
 
 section.card p {
@@ -143,9 +143,8 @@ footer > .row > * a {
 }
 
 .external-redirect {
-    background: #FFB324;
-    border-radius: 0.5em;
-    box-shadow: 0px 0px 10px 1px rgb(0, 0, 0, 15%);
+    background: #FFA500;
+    box-shadow: 0px 0px 10px 1px rgb(0, 0, 0, 10%);
     width: max-content;
     padding: 0.5em;
     text-decoration: none;
@@ -155,7 +154,7 @@ footer > .row > * a {
 }
 
 .newscard {
-    box-shadow: 0px 0px 20px 1px rgb(0, 0, 0, 15%);
+    box-shadow: 0px 0px 20px 5px rgb(0, 0, 0, 10%);
     background-color: #F6F7F9;
     display: flex;
     flex-direction: column;
@@ -179,4 +178,39 @@ footer > .row > * a {
     border-top-right-radius: 20px;
     width: 100%;
     margin: 0;
+}
+
+table {
+    width: 100%;
+}
+
+table * {
+    padding: 0.5em;
+    text-align: center;
+}
+
+thead * {
+    font-weight: bold;
+    font-size: 18px;
+    border-bottom: 1px solid black;
+}
+
+tbody > * > :nth-child(3) {
+    text-align: left;
+}
+
+tbody > :nth-child(odd) {
+    background: #f9f9f9;
+}
+
+tbody > :nth-child(even) {
+    background: #e0e0e0;
+}   
+
+table .pf {
+    background-color: rgba(172, 253, 217, 0.75);
+}
+
+table .pj {
+    background-color: rgba(226, 172, 255, 0.75);
 }
