@@ -214,3 +214,37 @@ table .pf {
 table .pj {
     background-color: rgba(226, 172, 255, 0.75);
 }
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-bottom: 1em;
+}
+
+fieldset * {
+    margin: 0.25em;
+}
+
+fieldset .textinput {
+    height: 2.5em;
+    width: 100%;
+    border: 1px solid #ECEDEE;
+    border-radius: 0px;
+    background-color: #F6F7F9;
+}
+
+
+button {
+    background: #FFA500;
+    box-shadow: 0px 0px 10px 1px rgb(0, 0, 0, 10%);
+    border: none;
+    font-weight: bold;
+    padding: 0.5em;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+} 
